@@ -1,0 +1,8 @@
+streamlit
+opencv-python
+deepface
+numpy
+pandas
+pytube
+tensorflow
+youtubesearchpython
